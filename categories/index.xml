@@ -10,21 +10,28 @@
 		
 		
 		
-			<lastBuildDate>Mon, 30 Nov 2026 14:14:00 +0000</lastBuildDate>
+			<lastBuildDate>Mon, 30 Nov 2026 15:10:00 +0000</lastBuildDate>
 		
 			<atom:link href="https://blog.alimov.top/categories/index.xml" rel="self" type="application/rss+xml" />
 			<item>
-				<title>Patents and Trademarks</title>
-				<link>https://blog.alimov.top/categories/patents-and-trademarks/</link>
-				<pubDate>Mon, 30 Nov 2026 14:14:00 +0000</pubDate>
-				<guid>https://blog.alimov.top/categories/patents-and-trademarks/</guid>
+				<title>Snowmobiles</title>
+				<link>https://blog.alimov.top/categories/snowmobiles/</link>
+				<pubDate>Mon, 30 Nov 2026 15:10:00 +0000</pubDate>
+				<guid>https://blog.alimov.top/categories/snowmobiles/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Новости</title>
 				<link>https://blog.alimov.top/categories/%D0%BD%D0%BE%D0%B2%D0%BE%D1%81%D1%82%D0%B8/</link>
-				<pubDate>Mon, 30 Nov 2026 14:14:00 +0000</pubDate>
+				<pubDate>Mon, 30 Nov 2026 15:10:00 +0000</pubDate>
 				<guid>https://blog.alimov.top/categories/%D0%BD%D0%BE%D0%B2%D0%BE%D1%81%D1%82%D0%B8/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Patents and Trademarks</title>
+				<link>https://blog.alimov.top/categories/patents-and-trademarks/</link>
+				<pubDate>Mon, 30 Nov 2026 14:14:00 +0000</pubDate>
+				<guid>https://blog.alimov.top/categories/patents-and-trademarks/</guid>
 				<description></description>
 			</item>
 			<item>
@@ -238,13 +245,6 @@
 				<description></description>
 			</item>
 			<item>
-				<title>Snowmobiles</title>
-				<link>https://blog.alimov.top/categories/snowmobiles/</link>
-				<pubDate>Thu, 12 Nov 2026 13:51:00 +0000</pubDate>
-				<guid>https://blog.alimov.top/categories/snowmobiles/</guid>
-				<description></description>
-			</item>
-			<item>
 				<title>Real Riders</title>
 				<link>https://blog.alimov.top/categories/real-riders/</link>
 				<pubDate>Mon, 09 Nov 2026 15:37:00 +0000</pubDate>
@@ -396,6 +396,13 @@
 				<link>https://blog.alimov.top/categories/repair--maintenance/</link>
 				<pubDate>Thu, 22 Jan 2026 12:52:10 +0000</pubDate>
 				<guid>https://blog.alimov.top/categories/repair--maintenance/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Skills</title>
+				<link>https://blog.alimov.top/categories/skills/</link>
+				<pubDate>Thu, 11 Apr 2024 19:00:00 +0000</pubDate>
+				<guid>https://blog.alimov.top/categories/skills/</guid>
 				<description></description>
 			</item>
 	</channel>
