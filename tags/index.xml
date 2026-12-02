@@ -10,11 +10,18 @@
 		
 		
 		
-			<lastBuildDate>Tue, 01 Dec 2026 14:27:00 +0000</lastBuildDate>
+			<lastBuildDate>Wed, 02 Dec 2026 12:26:00 +0000</lastBuildDate>
 		
 			<atom:link href="https://blog.alimov.top/tags/index.xml" rel="self" type="application/rss+xml" />
 			<item>
-				<title>QJ Motor</title>
+				<title>Mv Agusta</title>
+				<link>https://blog.alimov.top/tags/mv-agusta/</link>
+				<pubDate>Wed, 02 Dec 2026 12:26:00 +0000</pubDate>
+				<guid>https://blog.alimov.top/tags/mv-agusta/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Qj Motor</title>
 				<link>https://blog.alimov.top/tags/qj-motor/</link>
 				<pubDate>Tue, 01 Dec 2026 14:27:00 +0000</pubDate>
 				<guid>https://blog.alimov.top/tags/qj-motor/</guid>
@@ -63,7 +70,7 @@
 				<description></description>
 			</item>
 			<item>
-				<title>Harley-Davidson</title>
+				<title>Harley Davidson</title>
 				<link>https://blog.alimov.top/tags/harley-davidson/</link>
 				<pubDate>Tue, 01 Dec 2026 13:22:00 +0000</pubDate>
 				<guid>https://blog.alimov.top/tags/harley-davidson/</guid>
@@ -112,7 +119,7 @@
 				<description></description>
 			</item>
 			<item>
-				<title>Ktm</title>
+				<title>KTM</title>
 				<link>https://blog.alimov.top/tags/ktm/</link>
 				<pubDate>Tue, 01 Dec 2026 13:14:00 +0000</pubDate>
 				<guid>https://blog.alimov.top/tags/ktm/</guid>
@@ -553,13 +560,6 @@
 				<description></description>
 			</item>
 			<item>
-				<title>Mv Agusta</title>
-				<link>https://blog.alimov.top/tags/mv-agusta/</link>
-				<pubDate>Mon, 23 Nov 2026 18:51:46 +0000</pubDate>
-				<guid>https://blog.alimov.top/tags/mv-agusta/</guid>
-				<description></description>
-			</item>
-			<item>
 				<title>Volkswagen Group</title>
 				<link>https://blog.alimov.top/tags/volkswagen-group/</link>
 				<pubDate>Mon, 23 Nov 2026 18:51:46 +0000</pubDate>
@@ -714,7 +714,7 @@
 				<description></description>
 			</item>
 			<item>
-				<title>ATV</title>
+				<title>Atv</title>
 				<link>https://blog.alimov.top/tags/atv/</link>
 				<pubDate>Fri, 20 Nov 2026 13:51:00 +0000</pubDate>
 				<guid>https://blog.alimov.top/tags/atv/</guid>
@@ -840,7 +840,7 @@
 				<description></description>
 			</item>
 			<item>
-				<title>Eicma</title>
+				<title>EICMA</title>
 				<link>https://blog.alimov.top/tags/eicma/</link>
 				<pubDate>Thu, 19 Nov 2026 13:01:00 +0000</pubDate>
 				<guid>https://blog.alimov.top/tags/eicma/</guid>
@@ -1036,7 +1036,7 @@
 				<description></description>
 			</item>
 			<item>
-				<title>Go-Kart</title>
+				<title>Go Kart</title>
 				<link>https://blog.alimov.top/tags/go-kart/</link>
 				<pubDate>Mon, 16 Nov 2026 14:57:00 +0000</pubDate>
 				<guid>https://blog.alimov.top/tags/go-kart/</guid>
@@ -1344,7 +1344,7 @@
 				<description></description>
 			</item>
 			<item>
-				<title>Bmw M 1000 Rr</title>
+				<title>BMW M 1000 RR</title>
 				<link>https://blog.alimov.top/tags/bmw-m-1000-rr/</link>
 				<pubDate>Tue, 10 Nov 2026 12:33:00 +0000</pubDate>
 				<guid>https://blog.alimov.top/tags/bmw-m-1000-rr/</guid>
@@ -1449,7 +1449,7 @@
 				<description></description>
 			</item>
 			<item>
-				<title>Ducati DesertX</title>
+				<title>Ducati Desertx</title>
 				<link>https://blog.alimov.top/tags/ducati-desertx/</link>
 				<pubDate>Fri, 06 Nov 2026 12:02:00 +0000</pubDate>
 				<guid>https://blog.alimov.top/tags/ducati-desertx/</guid>
@@ -1834,7 +1834,7 @@
 				<description></description>
 			</item>
 			<item>
-				<title>Livewire</title>
+				<title>LiveWire</title>
 				<link>https://blog.alimov.top/tags/livewire/</link>
 				<pubDate>Sat, 31 Oct 2026 12:59:00 +0000</pubDate>
 				<guid>https://blog.alimov.top/tags/livewire/</guid>
@@ -1953,7 +1953,7 @@
 				<description></description>
 			</item>
 			<item>
-				<title>BMW R 1300 GS</title>
+				<title>Bmw R 1300 Gs</title>
 				<link>https://blog.alimov.top/tags/bmw-r-1300-gs/</link>
 				<pubDate>Thu, 29 Oct 2026 14:47:00 +0000</pubDate>
 				<guid>https://blog.alimov.top/tags/bmw-r-1300-gs/</guid>
@@ -2191,14 +2191,14 @@
 				<description></description>
 			</item>
 			<item>
-				<title>Honda Cbr500r</title>
+				<title>Honda CBR500R</title>
 				<link>https://blog.alimov.top/tags/honda-cbr500r/</link>
 				<pubDate>Fri, 23 Oct 2026 12:06:00 +0000</pubDate>
 				<guid>https://blog.alimov.top/tags/honda-cbr500r/</guid>
 				<description></description>
 			</item>
 			<item>
-				<title>Honda Cbr600rr</title>
+				<title>Honda CBR600RR</title>
 				<link>https://blog.alimov.top/tags/honda-cbr600rr/</link>
 				<pubDate>Fri, 23 Oct 2026 12:06:00 +0000</pubDate>
 				<guid>https://blog.alimov.top/tags/honda-cbr600rr/</guid>
@@ -2604,7 +2604,7 @@
 				<description></description>
 			</item>
 			<item>
-				<title>Yamaha MT-07</title>
+				<title>Yamaha Mt-07</title>
 				<link>https://blog.alimov.top/tags/yamaha-mt-07/</link>
 				<pubDate>Fri, 16 Oct 2026 12:04:00 +0000</pubDate>
 				<guid>https://blog.alimov.top/tags/yamaha-mt-07/</guid>
@@ -2618,17 +2618,17 @@
 				<description></description>
 			</item>
 			<item>
+				<title>Can Am Origin</title>
+				<link>https://blog.alimov.top/tags/can-am-origin/</link>
+				<pubDate>Thu, 15 Oct 2026 13:23:00 +0000</pubDate>
+				<guid>https://blog.alimov.top/tags/can-am-origin/</guid>
+				<description></description>
+			</item>
+			<item>
 				<title>Can Am Pulse</title>
 				<link>https://blog.alimov.top/tags/can-am-pulse/</link>
 				<pubDate>Thu, 15 Oct 2026 13:23:00 +0000</pubDate>
 				<guid>https://blog.alimov.top/tags/can-am-pulse/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Can-Am Origin</title>
-				<link>https://blog.alimov.top/tags/can-am-origin/</link>
-				<pubDate>Thu, 15 Oct 2026 13:23:00 +0000</pubDate>
-				<guid>https://blog.alimov.top/tags/can-am-origin/</guid>
 				<description></description>
 			</item>
 			<item>
@@ -2996,7 +2996,7 @@
 				<description></description>
 			</item>
 			<item>
-				<title>E Bike</title>
+				<title>E-Bike</title>
 				<link>https://blog.alimov.top/tags/e-bike/</link>
 				<pubDate>Wed, 07 Oct 2026 12:50:00 +0000</pubDate>
 				<guid>https://blog.alimov.top/tags/e-bike/</guid>
@@ -3535,7 +3535,7 @@
 				<description></description>
 			</item>
 			<item>
-				<title>Yamaha Yzf R3</title>
+				<title>Yamaha YZF-R3</title>
 				<link>https://blog.alimov.top/tags/yamaha-yzf-r3/</link>
 				<pubDate>Mon, 28 Sep 2026 11:59:00 +0000</pubDate>
 				<guid>https://blog.alimov.top/tags/yamaha-yzf-r3/</guid>
@@ -3906,7 +3906,7 @@
 				<description></description>
 			</item>
 			<item>
-				<title>Sur Ron</title>
+				<title>Sur-Ron</title>
 				<link>https://blog.alimov.top/tags/sur-ron/</link>
 				<pubDate>Sat, 19 Sep 2026 12:49:00 +0000</pubDate>
 				<guid>https://blog.alimov.top/tags/sur-ron/</guid>
@@ -4214,7 +4214,7 @@
 				<description></description>
 			</item>
 			<item>
-				<title>Can Am Maverick X3</title>
+				<title>Can-Am Maverick X3</title>
 				<link>https://blog.alimov.top/tags/can-am-maverick-x3/</link>
 				<pubDate>Sun, 13 Sep 2026 11:53:00 +0000</pubDate>
 				<guid>https://blog.alimov.top/tags/can-am-maverick-x3/</guid>
@@ -4543,7 +4543,7 @@
 				<description></description>
 			</item>
 			<item>
-				<title>Sea Doo</title>
+				<title>Sea-Doo</title>
 				<link>https://blog.alimov.top/tags/sea-doo/</link>
 				<pubDate>Fri, 04 Sep 2026 11:33:00 +0000</pubDate>
 				<guid>https://blog.alimov.top/tags/sea-doo/</guid>
@@ -4648,7 +4648,7 @@
 				<description></description>
 			</item>
 			<item>
-				<title>Gasgas</title>
+				<title>GasGas</title>
 				<link>https://blog.alimov.top/tags/gasgas/</link>
 				<pubDate>Thu, 03 Sep 2026 11:49:00 +0000</pubDate>
 				<guid>https://blog.alimov.top/tags/gasgas/</guid>
@@ -6384,7 +6384,7 @@
 				<description></description>
 			</item>
 			<item>
-				<title>Kawasaki Z900rs</title>
+				<title>Kawasaki Z900RS</title>
 				<link>https://blog.alimov.top/tags/kawasaki-z900rs/</link>
 				<pubDate>Wed, 29 Jul 2026 12:01:00 +0000</pubDate>
 				<guid>https://blog.alimov.top/tags/kawasaki-z900rs/</guid>
@@ -7686,7 +7686,7 @@
 				<description></description>
 			</item>
 			<item>
-				<title>Yamaha Pg-1</title>
+				<title>Yamaha Pg 1</title>
 				<link>https://blog.alimov.top/tags/yamaha-pg-1/</link>
 				<pubDate>Mon, 13 Jul 2026 11:36:00 +0000</pubDate>
 				<guid>https://blog.alimov.top/tags/yamaha-pg-1/</guid>
@@ -8106,7 +8106,7 @@
 				<description></description>
 			</item>
 			<item>
-				<title>Ktm 390 Duke</title>
+				<title>KTM 390 Duke</title>
 				<link>https://blog.alimov.top/tags/ktm-390-duke/</link>
 				<pubDate>Tue, 07 Jul 2026 12:12:00 +0000</pubDate>
 				<guid>https://blog.alimov.top/tags/ktm-390-duke/</guid>
@@ -8855,7 +8855,7 @@
 				<description></description>
 			</item>
 			<item>
-				<title>Ktm 790 Duke</title>
+				<title>KTM 790 Duke</title>
 				<link>https://blog.alimov.top/tags/ktm-790-duke/</link>
 				<pubDate>Thu, 25 Jun 2026 14:35:00 +0000</pubDate>
 				<guid>https://blog.alimov.top/tags/ktm-790-duke/</guid>
@@ -8911,7 +8911,7 @@
 				<description></description>
 			</item>
 			<item>
-				<title>Honda XL750 Transalp</title>
+				<title>Honda Xl750 Transalp</title>
 				<link>https://blog.alimov.top/tags/honda-xl750-transalp/</link>
 				<pubDate>Thu, 25 Jun 2026 12:38:00 +0000</pubDate>
 				<guid>https://blog.alimov.top/tags/honda-xl750-transalp/</guid>
@@ -11165,7 +11165,7 @@
 				<description></description>
 			</item>
 			<item>
-				<title>820rr Rs</title>
+				<title>820rr-Rs</title>
 				<link>https://blog.alimov.top/tags/820rr-rs/</link>
 				<pubDate>Wed, 27 May 2026 12:17:00 +0000</pubDate>
 				<guid>https://blog.alimov.top/tags/820rr-rs/</guid>
@@ -17871,7 +17871,7 @@
 				<description></description>
 			</item>
 			<item>
-				<title>Yamaha Yzf-R7</title>
+				<title>Yamaha YZF-R7</title>
 				<link>https://blog.alimov.top/tags/yamaha-yzf-r7/</link>
 				<pubDate>Wed, 11 Feb 2026 14:13:08 +0000</pubDate>
 				<guid>https://blog.alimov.top/tags/yamaha-yzf-r7/</guid>
