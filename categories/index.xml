@@ -10,21 +10,42 @@
 		
 		
 		
-			<lastBuildDate>Sun, 06 Dec 2026 12:44:00 +0000</lastBuildDate>
+			<lastBuildDate>Mon, 07 Dec 2026 12:49:00 +0000</lastBuildDate>
 		
 			<atom:link href="https://blog.alimov.top/categories/index.xml" rel="self" type="application/rss+xml" />
 			<item>
-				<title>Recalls</title>
-				<link>https://blog.alimov.top/categories/recalls/</link>
-				<pubDate>Sun, 06 Dec 2026 12:44:00 +0000</pubDate>
-				<guid>https://blog.alimov.top/categories/recalls/</guid>
+				<title>Индустрия</title>
+				<link>https://blog.alimov.top/categories/%D0%B8%D0%BD%D0%B4%D1%83%D1%81%D1%82%D1%80%D0%B8%D1%8F/</link>
+				<pubDate>Mon, 07 Dec 2026 12:49:00 +0000</pubDate>
+				<guid>https://blog.alimov.top/categories/%D0%B8%D0%BD%D0%B4%D1%83%D1%81%D1%82%D1%80%D0%B8%D1%8F/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Новости</title>
 				<link>https://blog.alimov.top/categories/%D0%BD%D0%BE%D0%B2%D0%BE%D1%81%D1%82%D0%B8/</link>
-				<pubDate>Sun, 06 Dec 2026 12:44:00 +0000</pubDate>
+				<pubDate>Mon, 07 Dec 2026 12:49:00 +0000</pubDate>
 				<guid>https://blog.alimov.top/categories/%D0%BD%D0%BE%D0%B2%D0%BE%D1%81%D1%82%D0%B8/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Mobility</title>
+				<link>https://blog.alimov.top/categories/mobility/</link>
+				<pubDate>Mon, 07 Dec 2026 12:29:00 +0000</pubDate>
+				<guid>https://blog.alimov.top/categories/mobility/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Гонки</title>
+				<link>https://blog.alimov.top/categories/%D0%B3%D0%BE%D0%BD%D0%BA%D0%B8/</link>
+				<pubDate>Mon, 07 Dec 2026 12:06:00 +0000</pubDate>
+				<guid>https://blog.alimov.top/categories/%D0%B3%D0%BE%D0%BD%D0%BA%D0%B8/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Recalls</title>
+				<link>https://blog.alimov.top/categories/recalls/</link>
+				<pubDate>Sun, 06 Dec 2026 12:44:00 +0000</pubDate>
+				<guid>https://blog.alimov.top/categories/recalls/</guid>
 				<description></description>
 			</item>
 			<item>
@@ -39,13 +60,6 @@
 				<link>https://blog.alimov.top/categories/event/</link>
 				<pubDate>Fri, 04 Dec 2026 14:45:00 +0000</pubDate>
 				<guid>https://blog.alimov.top/categories/event/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Индустрия</title>
-				<link>https://blog.alimov.top/categories/%D0%B8%D0%BD%D0%B4%D1%83%D1%81%D1%82%D1%80%D0%B8%D1%8F/</link>
-				<pubDate>Fri, 04 Dec 2026 13:21:00 +0000</pubDate>
-				<guid>https://blog.alimov.top/categories/%D0%B8%D0%BD%D0%B4%D1%83%D1%81%D1%82%D1%80%D0%B8%D1%8F/</guid>
 				<description></description>
 			</item>
 			<item>
@@ -74,13 +88,6 @@
 				<link>https://blog.alimov.top/categories/electric-motorcycles/</link>
 				<pubDate>Thu, 03 Dec 2026 14:39:00 +0000</pubDate>
 				<guid>https://blog.alimov.top/categories/electric-motorcycles/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Гонки</title>
-				<link>https://blog.alimov.top/categories/%D0%B3%D0%BE%D0%BD%D0%BA%D0%B8/</link>
-				<pubDate>Thu, 03 Dec 2026 13:40:00 +0000</pubDate>
-				<guid>https://blog.alimov.top/categories/%D0%B3%D0%BE%D0%BD%D0%BA%D0%B8/</guid>
 				<description></description>
 			</item>
 			<item>
@@ -242,13 +249,6 @@
 				<link>https://blog.alimov.top/categories/antiques/</link>
 				<pubDate>Fri, 13 Nov 2026 12:57:00 +0000</pubDate>
 				<guid>https://blog.alimov.top/categories/antiques/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Mobility</title>
-				<link>https://blog.alimov.top/categories/mobility/</link>
-				<pubDate>Thu, 12 Nov 2026 15:30:00 +0000</pubDate>
-				<guid>https://blog.alimov.top/categories/mobility/</guid>
 				<description></description>
 			</item>
 			<item>
