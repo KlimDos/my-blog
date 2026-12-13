@@ -10,21 +10,28 @@
 		
 		
 		
-			<lastBuildDate>Sat, 12 Dec 2026 13:34:00 +0000</lastBuildDate>
+			<lastBuildDate>Sun, 13 Dec 2026 13:05:00 +0000</lastBuildDate>
 		
 			<atom:link href="https://blog.alimov.top/categories/index.xml" rel="self" type="application/rss+xml" />
 			<item>
-				<title>MotoGP</title>
-				<link>https://blog.alimov.top/categories/motogp/</link>
-				<pubDate>Sat, 12 Dec 2026 13:34:00 +0000</pubDate>
-				<guid>https://blog.alimov.top/categories/motogp/</guid>
+				<title>Гонки</title>
+				<link>https://blog.alimov.top/categories/%D0%B3%D0%BE%D0%BD%D0%BA%D0%B8/</link>
+				<pubDate>Sun, 13 Dec 2026 13:05:00 +0000</pubDate>
+				<guid>https://blog.alimov.top/categories/%D0%B3%D0%BE%D0%BD%D0%BA%D0%B8/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Новости</title>
 				<link>https://blog.alimov.top/categories/%D0%BD%D0%BE%D0%B2%D0%BE%D1%81%D1%82%D0%B8/</link>
-				<pubDate>Sat, 12 Dec 2026 13:34:00 +0000</pubDate>
+				<pubDate>Sun, 13 Dec 2026 13:05:00 +0000</pubDate>
 				<guid>https://blog.alimov.top/categories/%D0%BD%D0%BE%D0%B2%D0%BE%D1%81%D1%82%D0%B8/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>MotoGP</title>
+				<link>https://blog.alimov.top/categories/motogp/</link>
+				<pubDate>Sat, 12 Dec 2026 13:34:00 +0000</pubDate>
+				<guid>https://blog.alimov.top/categories/motogp/</guid>
 				<description></description>
 			</item>
 			<item>
@@ -165,13 +172,6 @@
 				<link>https://blog.alimov.top/categories/mobility/</link>
 				<pubDate>Mon, 07 Dec 2026 12:29:00 +0000</pubDate>
 				<guid>https://blog.alimov.top/categories/mobility/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Гонки</title>
-				<link>https://blog.alimov.top/categories/%D0%B3%D0%BE%D0%BD%D0%BA%D0%B8/</link>
-				<pubDate>Mon, 07 Dec 2026 12:06:00 +0000</pubDate>
-				<guid>https://blog.alimov.top/categories/%D0%B3%D0%BE%D0%BD%D0%BA%D0%B8/</guid>
 				<description></description>
 			</item>
 			<item>
